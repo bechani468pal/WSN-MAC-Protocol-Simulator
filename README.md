@@ -87,28 +87,30 @@ The results folder contains:
 
 ## 10. Simulation Results
 
-The simulator was executed with 20 sensor nodes
-over a 100-second simulation period.
+The simulator was executed with 20 sensor nodes over a 100-second simulation period.
 
 ### Performance Comparison
 
 | Metric | TDMA | CSMA/CA |
 |---|---:|---:|
 | Generated Packets | 951 | 951 |
-| Delivered Packets | 917 | 951 |
-| Dropped Packets | 34 | 0 |
-| Throughput (kbps) | 37.5603 | 38.953 |
-| Average Latency (ms) | 100.0562 | 21.9975 |
-| Packet Delivery Ratio (%) | 96.42 | 100 |
+| Delivered Packets | 946 | 951 |
+| Dropped Packets | 5 | 0 |
+| Throughput (kbps) | 38.7482 | 38.953 |
+| Average Latency (ms) | 251.8847 | 21.9975 |
+| Packet Delivery Ratio (%) | 99.47 | 100.00 |
+| Total Energy Consumed (J) | 24.217822 | 24.345612 |
+| Average Energy per Node (J) | 1.210891 | 1.217281 |
 
 ### Observations
 
-- CSMA/CA achieved higher throughput in this simulation.
-- CSMA/CA recorded lower average latency.
+- CSMA/CA achieved a slightly higher throughput than TDMA.
+- CSMA/CA recorded significantly lower average latency.
 - CSMA/CA achieved a higher packet delivery ratio.
-- Energy consumption is compared separately using the per-node energy graph.
+- TDMA consumed slightly less energy than CSMA/CA.
+- Both protocols demonstrated comparable throughput and energy consumption.
 
-The results represent a simplified simulation model.
+The results represent a simplified simulation model and may vary when network parameters are changed.
 
 
 ## 11. Conclusion
